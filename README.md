@@ -18,6 +18,8 @@ Most of the Qidi Box code has been removed.
 
 If you have the Qidi Box installed, this setup is not intended for you.
 
+However there are some useful macros in the My_calibration_Macros that will work and are quiite unique
+
 This project keeps the useful Qidi-compatible parts where needed, but the main goal is a simpler external-filament Klipper workflow.
 
 ---
